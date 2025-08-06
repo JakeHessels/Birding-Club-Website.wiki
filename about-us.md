@@ -1,0 +1,1 @@
+The about us page outlines information about the club.
