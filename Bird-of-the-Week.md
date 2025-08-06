@@ -1,0 +1,1 @@
+Displays the bird of the week from the randomly generated bird of the week.
